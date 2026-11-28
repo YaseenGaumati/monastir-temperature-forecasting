@@ -1,0 +1,9 @@
+numpy
+pandas
+openpyxl
+scipy
+matplotlib
+scikit-learn==1.9.1
+xgboost==3.2.0
+tensorflow==2.21.0
+jupyterlab
