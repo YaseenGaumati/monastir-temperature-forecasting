@@ -1,0 +1,5 @@
+*.xlsx
+outputs/
+outputs_for_paper.zip
+.ipynb_checkpoints/
+__pycache__/
